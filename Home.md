@@ -1,0 +1,3 @@
+**About This Project**
+
+[Survival of the Best Fit](www.survivalofthebestfit.com) is a web simulation of how blind usage of algorithms in hiring practices can reinforce workforce inequality. It aims to break down the barrier between internet users and the technologies behind building the internet (particularly AI and ML), by giving them an understanding of how decisions made by developers directly impact the decisions produced by algorithms. This wiki is a live collection of our work-in-progress; including research we've done, ideas we've had, and areas we wish to explore further.

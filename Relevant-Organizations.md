@@ -1,4 +1,4 @@
-A continuously updated list of organizations/groups working in the field to reach out to/follow/learn from:
+A continuously updated list of organizations, groups, and research centers working in the field to reach out to/follow/learn from:
 
 - [AI Now Institute](https://ainowinstitute.org) (NYU)
 - [Algorithmic Justice League](https://www.ajlunited.org/): algorithmic bias

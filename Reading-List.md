@@ -8,6 +8,10 @@ For a more comprehensive list of the work we came across, learned from, or bookm
 
 * [An Examination of Hiring Algorithms, Equity, and Bias](https://www.upturn.org/reports/2018/hiring-algorithms/): Report by  [Upturn](https://www.upturn.org) on bias in automated hiring.
 
+* [Ethics Alone Can't Change Big Tech](https://slate.com/technology/2019/04/ethics-board-google-ai.html)
+
+[From Principles to Action: How Do We Implement Tech Ethics?](https://blog.usejournal.com/from-principles-to-action-how-do-we-implement-tech-ethics-d59aebb05ed8?sk=d01ca6f6d827b44414d34730dd920ab2)
+
 * [AI Now Report 2018](https://ainowinstitute.org/AI_Now_2018_Report.pdf)
 
 * [Ethical OS Toolkit](https://ethicalos.org/wp-content/uploads/2018/08/Ethical-OS-Toolkit.pdf) - refer to page 43 for Risk Zone 4: Machine Ethics & Algorithmic Bias

@@ -43,3 +43,4 @@ the must-read: [Upturn's new report](https://www.upturn.org/reports/2018/hiring-
 * [AI Now's Algorithmic Impact Assessment](https://ainowinstitute.org/aiareport2018.pdf)
 * [[HBR] Liberal Arts Majors are the Future of the Tech Indsutry](https://hbr.org/2017/07/liberal-arts-in-the-data-age): on including non-tech experts in tech's decision making processes <br>
 [On Diversity in Tech](https://www.fastcompany.com/90259821/the-answer-to-techs-ethical-problems-is-greater-diversity)
+* [We Need a Chance in Computer Science Curricula](https://www.fastcompany.com/90355969/want-to-fix-big-tech-change-what-classes-are-required-for-a-computer-science-degree)

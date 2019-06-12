@@ -26,4 +26,4 @@ For a more comprehensive list of the work we came across, learned from, or bookm
 
 * [On Diversity in Tech](https://www.fastcompany.com/90259821/the-answer-to-techs-ethical-problems-is-greater-diversity)
 
-* [We Need a Chance in Computer Science Curricula](https://www.fastcompany.com/90355969/want-to-fix-big-tech-change-what-classes-are-required-for-a-computer-science-degree)
+* [We Need a Change in Computer Science Curricula](https://www.fastcompany.com/90355969/want-to-fix-big-tech-change-what-classes-are-required-for-a-computer-science-degree)

@@ -1,4 +1,4 @@
-For a more comprehensive list of the work we came across, learned from, or bookmarked, [go here](https://github.com/AliaElKattan/survivalofthebestfit/wiki/Research-&-Writing). Feel free to reach out at survivalofthebestfit@gmail.com with any thoughts!
+For a more comprehensive list of the work we came across, learned from, or bookmarked, [go here](https://github.com/AliaElKattan/survivalofthebestfit/wiki/Research-&-Writing).
 
 # Algorithmic Bias Reading List
 

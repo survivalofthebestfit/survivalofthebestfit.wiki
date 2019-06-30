@@ -1,6 +1,6 @@
 # Dealing with push/pull of `/dist`
 
-All of our compiled files are added to dist so we can deploy `\dist` only on gh-pages branch. While developing, the easiest to avoid merge conflict with this directory would be:
+All of our compiled files are added to `/dist` so we can just deploy this folder on the `gh-pages` branch. While developing, the easiest to avoid merge conflict with this directory would be:
 
 `git add -- . :!dist/*`
 

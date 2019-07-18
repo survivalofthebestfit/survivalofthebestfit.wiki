@@ -1,1 +1,1 @@
-Feel free to reach out at survivalofthebestfit@gmail.com with any thoughts!
+Feel free to reach out at survivalofthebestfit@gmail.com or tweet @sotbf_ with any thoughts

@@ -4,7 +4,7 @@ We are compiling this list for anyone who wants to learn more about the case for
 
 ## First of all, what is algorithmic bias?
 
-* [Machine Learning for All](https://media.licdn.com/dms/document/C4E1FAQF2h8miO84Baw/feedshare-document-pdf-analyzed/0?e=1563512400&v=beta&t=Dd7pZZ-RJNTBBRcKl_ssoITQgOtMGl4M3XqIY9BBYJU)
+* [Machine Learning for Everyone](https://vas3k.com/blog/machine_learning/)
 
 * [Mozilla's 2019 Internet Health Report](https://internethealthreport.org/2019/)
 
@@ -24,7 +24,7 @@ We are compiling this list for anyone who wants to learn more about the case for
 
 * [Norms for Beneficial A.I.: A Computational Analysis of the Societal Value Alignment Problem](https://arxiv.org/pdf/1907.03843.pdf)
 
-* [TED talk - Machine intelligence makes human morals more important](https://www.ted.com/talks/zeynep_tufekci_machine_intelligence_makes_human_morals_more_important) -  a case for why we "cannot outsource our responsibilities to machines," and must "hold on ever tighter to human values and human ethics."
+* [TED talk - Machine intelligence makes human morals more important](https://www.ted.com/talks/zeynep_tufekci_machine_intelligence_makes_human_morals_more_important): why we "cannot outsource our responsibilities to machines," and must "hold on ever tighter to human values and human ethics."
 
 ## So what can we do about it?
 

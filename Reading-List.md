@@ -1,6 +1,6 @@
-For a more comprehensive list of the work we came across, learned from, or bookmarked, [go here](https://github.com/AliaElKattan/survivalofthebestfit/wiki/Research-&-Writing).
+# Algorithmic Bias
 
-# Algorithmic Bias Reading List
+We are compiling this list for anyone who wants to learn more about the case for why and how we can make AI systems more inclusive. For a more comprehensive list of the work we came across, learned from, or bookmarked, [go here](https://github.com/AliaElKattan/survivalofthebestfit/wiki/Research-&-Writing).
 
 ## First of all, what is AI?
 
@@ -22,8 +22,11 @@ For a more comprehensive list of the work we came across, learned from, or bookm
 
 * [Against Black Inclusion in Facial Recognition](http://decolonizedtech.com/2017/08/15/against-black-inclusion-in-facial-recognition/): provides another perspective on advocating for greater representation in tech - what if it's a technology we don't want to be used at all?
 
+* [On Diversity in Tech](https://www.fastcompany.com/90259821/the-answer-to-techs-ethical-problems-is-greater-diversity)
 
-## So what should we do about it?
+* [Norms for Beneficial A.I.: A Computational Analysis of the Societal Value Alignment Problem](https://arxiv.org/pdf/1907.03843.pdf)
+
+## So what can we do about it?
 
 * [Ethics Alone Can't Change Big Tech](https://slate.com/technology/2019/04/ethics-board-google-ai.html)
 
@@ -36,6 +39,4 @@ For a more comprehensive list of the work we came across, learned from, or bookm
 * [AI Now's Algorithmic Impact Assessment](https://ainowinstitute.org/aiareport2018.pdf)
 
 * [We Need a Change in Computer Science Curricula](https://www.fastcompany.com/90355969/want-to-fix-big-tech-change-what-classes-are-required-for-a-computer-science-degree)
-
-* [Norms for Beneficial A.I.: A Computational Analysis of the Societal Value Alignment Problem](https://arxiv.org/pdf/1907.03843.pdf)
 

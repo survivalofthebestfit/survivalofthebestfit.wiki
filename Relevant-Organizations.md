@@ -12,3 +12,5 @@ A continuously updated list of organizations, groups, and research centers worki
 - [Doteveryone](https://doteveryone.org.uk/): independent UK-based think tank exploring responsible tech
 - [Upturn](https://www.upturn.org/): based in D.C. "promotes equity and justice in the 
 design, governance, and use of digital technology"
+- [Algorithm Watch](https://algorithmwatch.org/en/)
+- [Decifer Studio](https://decifer.tech/)

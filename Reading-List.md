@@ -16,6 +16,8 @@ We are compiling this list for anyone who wants to learn more about the case for
 
 * ['The Algorithms aren't Biased, We Are'](https://medium.com/mit-media-lab/the-algorithms-arent-biased-we-are-a691f5f6f6f2): An important biased that at the end of the day, this is a human problem - machines don't work on their own.
 
+* [AI Myths](https://www.aimyths.org/): A website busting common misconceptions about AI and bias.
+
 ## Why should AI be inclusive?
 
 * [Against Black Inclusion in Facial Recognition](http://decolonizedtech.com/2017/08/15/against-black-inclusion-in-facial-recognition/): provides another perspective on advocating for greater representation in tech - what if it's a technology we don't want to be used at all?
@@ -25,6 +27,11 @@ We are compiling this list for anyone who wants to learn more about the case for
 * [Norms for Beneficial A.I.: A Computational Analysis of the Societal Value Alignment Problem](https://arxiv.org/pdf/1907.03843.pdf)
 
 * [TED talk - Machine intelligence makes human morals more important](https://www.ted.com/talks/zeynep_tufekci_machine_intelligence_makes_human_morals_more_important): why we "cannot outsource our responsibilities to machines," and must "hold on ever tighter to human values and human ethics."
+
+## The Rise of AI in Hiring
+* [OpenAI’s GPT is a Recruiter’s Dream Tool. Tests Show There’s Racial Bias](https://www.bloomberg.com/graphics/2024-openai-gpt-hiring-racial-discrimination/) by Bloomberg
+
+* [Want AI to Write Your Resume? Here’s What You Should Keep in Mind](https://foundation.mozilla.org/en/blog/ai-resume-builder-bias/) by Mozilla
 
 ## So what can we do about it?
 
